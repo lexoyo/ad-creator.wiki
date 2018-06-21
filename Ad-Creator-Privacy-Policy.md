@@ -3,8 +3,7 @@ Privacy Policy
 
 Last updated: September 06, 2017
 
-Ad Creator ("us", "we", or "our") operates the http://ad-
-creator.herokuapp.com/ website (the "Service").
+Ad Creator ("us", "we", or "our") operates the http://ad-creator.herokuapp.com/ website (the "Service").
 
 This page informs you of our policies regarding the collection, use and
 disclosure of Personal Information when you use our Service.
